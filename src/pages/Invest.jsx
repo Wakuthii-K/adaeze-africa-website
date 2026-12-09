@@ -144,8 +144,8 @@ export default function Invest() {
       <Seo title="Invest in us" description="Invest in enterprise-led climate resilience in Northern Kenya: camel milk, livestock meats, and mobile veterinary services, with Adaeze Africa Group." />
 
       {/* Hero */}
-      <section className="wrap" style={{ paddingTop: 80, paddingBottom: 96, display: 'grid', gridTemplateColumns: 'repeat(auto-fit,minmax(min(100%,460px),1fr))', gap: 64, alignItems: 'center' }}>
-        <div style={{ display: 'flex', flexDirection: 'column', gap: 26 }}>
+      <section className="wrap hero">
+        <div className="hero-text">
           <div className="eyebrow">Invest in us</div>
           <h1 style={{ fontSize: 'clamp(40px,4.8vw,62px)', lineHeight: 1.06 }}>Invest in climate resilience that pays for itself.</h1>
           <p className="lead" style={{ maxWidth: 540 }}>Adaeze Africa Group builds profitable value chains around the camel and livestock in Northern Kenya. Your capital helps pastoralist communities earn reliable income as droughts grow more frequent.</p>
@@ -156,7 +156,7 @@ export default function Invest() {
               : <a className="btn btn-o" href="#ways" onClick={(e) => { e.preventDefault(); document.getElementById('ways')?.scrollIntoView({ behavior: 'smooth' }); }}>Ways to invest</a>}
           </div>
         </div>
-        <Photo src={PHOTOS.investHero.src} alt={PHOTOS.investHero.alt} label={PHOTOS.investHero.label} position={PHOTOS.investHero.position} ratio="4/5" />
+        <div className="hero-media"><Photo src={PHOTOS.investHero.src} alt={PHOTOS.investHero.alt} label={PHOTOS.investHero.label} position={PHOTOS.investHero.position} ratio="4/5" /></div>
       </section>
 
       {/* Thesis */}

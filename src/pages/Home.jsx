@@ -19,8 +19,8 @@ export default function Home() {
     <>
       <Seo description="Adaeze Africa builds climate resilience for pastoralist communities in Northern Kenya through enterprise: camel milk, veterinary services, Lifi Coco and livestock meats." />
 
-      <section className="wrap" style={{ paddingTop: 80, paddingBottom: 96, display: 'grid', gridTemplateColumns: 'repeat(auto-fit,minmax(min(100%,460px),1fr))', gap: 64, alignItems: 'center' }}>
-        <div style={{ display: 'flex', flexDirection: 'column', gap: 26 }}>
+      <section className="wrap hero">
+        <div className="hero-text">
           <div className="eyebrow">Climate resilience through enterprise</div>
           <h1 style={{ fontSize: 'clamp(40px,4.8vw,62px)', lineHeight: 1.06 }}>Enterprise-led climate resilience for pastoralist communities.</h1>
           <p className="lead" style={{ maxWidth: 540 }}>We build commercial value chains around the camel and livestock, so communities in Marsabit, Samburu and Isiolo earn reliable income as the climate changes.</p>
@@ -29,7 +29,7 @@ export default function Home() {
             <Link className="btn btn-o" to="/indigenous-connection">Indigenous Connection</Link>
           </div>
         </div>
-        {P(PHOTOS.homeHero, { ratio: '4/5' })}
+        <div className="hero-media">{P(PHOTOS.homeHero, { ratio: '4/5' })}</div>
       </section>
 
       <section style={{ background: 'var(--ink)', color: '#f3ebe6' }}>
