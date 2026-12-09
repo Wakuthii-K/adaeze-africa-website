@@ -25,7 +25,7 @@ export default function IndigenousConnection() {
           <h1 style={{ color: '#fff', fontSize: 'clamp(42px,5vw,68px)', lineHeight: 1.04 }}>Indigenous Connection</h1>
           <p style={{ fontSize: 19, lineHeight: 1.6, color: '#e6d9d4', maxWidth: 520 }}>The flagship programme of Adaeze Africa Group, anchored in indigenous knowledge and practice and building value chains with the indigenous peoples of Northern Kenya.</p>
         </div>
-        <Photo src={PHOTOS.icHero.src} alt={PHOTOS.icHero.alt} label={PHOTOS.icHero.label} style={{ borderRadius: 0, minHeight: 360 }} />
+        <Photo src={PHOTOS.icHero.src} alt={PHOTOS.icHero.alt} label={PHOTOS.icHero.label} position={PHOTOS.icHero.position} style={{ borderRadius: 0, minHeight: 360 }} />
       </section>
 
       <section className="wrap" style={{ paddingTop: 104, paddingBottom: 104, display: 'grid', gridTemplateColumns: 'repeat(auto-fit,minmax(min(100%,300px),1fr))', gap: '24px 64px' }}>
@@ -64,7 +64,7 @@ export default function IndigenousConnection() {
 
       <section className="wrap" style={{ paddingTop: 96, paddingBottom: 96, display: 'grid', gridTemplateColumns: 'repeat(auto-fit,minmax(min(100%,280px),1fr))', gap: 16 }}>
         {[PHOTOS.icRow1, PHOTOS.icRow2, PHOTOS.icRow3].map((p) => (
-          <Photo key={p.label} src={p.src} alt={p.alt} label={p.label} ratio="4/5" />
+          <Photo key={p.label} src={p.src} alt={p.alt} label={p.label} position={p.position} ratio="4/5" />
         ))}
       </section>
 

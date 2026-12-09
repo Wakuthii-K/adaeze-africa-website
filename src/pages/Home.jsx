@@ -12,7 +12,7 @@ const VALUE_CHAINS = [
   { photo: PHOTOS.workLivestock, title: 'Livestock meats', body: 'Linking pastoralists to feedlots and off-takers in the beef, goat and sheep value chain, delivered through Indigenous Connection.' },
 ];
 
-const P = (p, props) => <Photo src={p.src} alt={p.alt} label={p.label} {...props} />;
+const P = (p, props) => <Photo src={p.src} alt={p.alt} label={p.label} position={p.position} {...props} />;
 
 export default function Home() {
   return (

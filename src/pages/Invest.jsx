@@ -156,7 +156,7 @@ export default function Invest() {
               : <a className="btn btn-o" href="#ways" onClick={(e) => { e.preventDefault(); document.getElementById('ways')?.scrollIntoView({ behavior: 'smooth' }); }}>Ways to invest</a>}
           </div>
         </div>
-        <Photo src={PHOTOS.investHero.src} alt={PHOTOS.investHero.alt} label={PHOTOS.investHero.label} ratio="4/5" />
+        <Photo src={PHOTOS.investHero.src} alt={PHOTOS.investHero.alt} label={PHOTOS.investHero.label} position={PHOTOS.investHero.position} ratio="4/5" />
       </section>
 
       {/* Thesis */}
@@ -280,7 +280,7 @@ export default function Invest() {
       </section>
 
       <section className="wrap" style={{ paddingBottom: 72 }}>
-        <p className="disclaimer">This page is for information only. It is not an offer to sell, or a solicitation of an offer to buy, any shares or other securities. Any investment will be made only on the basis of formal documents and is subject to applicable law. Investing in early-stage businesses carries risk, including the loss of capital.</p>
+        <p className="disclaimer">This page is for information only. It is not an offer to sell, or a solicitation of an offer to buy, any shares or other securities. Any investment will be made only on the basis of formal documents and is subject to applicable law.</p>
       </section>
     </>
   );
