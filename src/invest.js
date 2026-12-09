@@ -9,10 +9,7 @@ export const INVESTOR_BRIEF = '';
 // Impact and traction figures. TODO: client to supply `value` for each (e.g. '1,200+').
 // `label` explains the figure; keep it short.
 export const METRICS = [
-  { value: '', label: 'Pastoralist households reached' },
-  { value: '', label: 'Litres of camel milk traded per month' },
-  { value: '', label: 'Animals treated by mobile vet clinics' },
-  { value: '', label: 'Share of women and youth in our supply chain' },
+  { value: '1,500+', label: 'Camels treated by our mobile vet clinics' },
   { value: '3', label: 'Counties served: Marsabit, Samburu, Isiolo' },
   { value: '7', label: 'Camel milk products trialled' },
 ];
