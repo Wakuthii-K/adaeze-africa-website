@@ -90,7 +90,10 @@ export default function Home() {
             <h2 style={{ color: '#fff', fontSize: 'clamp(28px,3vw,40px)', lineHeight: 1.15 }}>Partner with us in Northern Kenya.</h2>
             <p style={{ fontSize: 17, lineHeight: 1.6, color: '#f3dcdc' }}>We welcome conversations with investors and development partners.</p>
           </div>
-          <Link className="btn btn-w" to="/contact">Get in touch</Link>
+          <div style={{ display: 'flex', gap: 14, flexWrap: 'wrap' }}>
+            <Link className="btn btn-w" to="/invest">Invest in us</Link>
+            <Link className="btn btn-w" to="/contact">Get in touch</Link>
+          </div>
         </div>
       </section>
     </>

@@ -73,3 +73,23 @@ p{margin:0;text-wrap:pretty}
 .btn:focus-visible,.nav a:focus-visible,a:focus-visible{outline:2px solid var(--crimson);outline-offset:3px}
 .ic-hero-panel{padding:96px 56px 96px max(32px,calc((100vw - 1240px)/2 + 32px))}
 @media(max-width:640px){.ic-hero-panel{padding:72px 32px}}
+/* invest page */
+.metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));border-top:1px solid var(--line)}
+.metric{padding:32px 24px 32px 0;border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:10px}
+.metric-v{font-family:Alegreya,Georgia,serif;font-size:clamp(44px,5vw,64px);line-height:1;color:var(--crimson);font-weight:500}
+.metric-v.ph-v{font-family:'IBM Plex Mono',monospace;font-size:20px;line-height:44px;color:#6a6255;background:repeating-linear-gradient(135deg,#ddd8ca 0 1px,#ebe7dc 1px 12px);padding:0 14px;align-self:flex-start;border-radius:2px}
+.metric-l{font-size:15px;line-height:1.45;color:var(--muted);font-weight:500;max-width:260px}
+.area h3 .num{display:block;font-family:'IBM Plex Mono',monospace;font-size:13px;letter-spacing:.1em;color:var(--crimson);padding-bottom:10px}
+.tier{background:#fff;border:1px solid var(--line);padding:36px;display:flex;flex-direction:column;gap:14px}
+.tier h3{font-size:30px;line-height:1.1}
+.tier p{font-size:16px;line-height:1.65;color:var(--muted);padding-bottom:12px}
+.tier-feature{background:var(--ink);border-color:var(--ink)}
+.tier-feature h3{color:#fff}.tier-feature p{color:#dccfc9}
+.tier-min{font-weight:600;color:var(--ink);padding-bottom:12px}
+.tier-feature .tier-min{color:#fff}
+@media(max-width:480px){.tier{padding:28px 20px}}
+.faq{border-top:1px solid var(--line)}.faq:last-child{border-bottom:1px solid var(--line)}
+.faq button{width:100%;display:flex;justify-content:space-between;gap:24px;text-align:left;background:none;border:0;padding:22px 0;font:inherit;font-size:18px;font-weight:600;color:var(--ink);cursor:pointer}
+.faq button:focus-visible{outline:2px solid var(--crimson);outline-offset:3px}
+.faq [id^=faq-]{padding-bottom:22px}
+.disclaimer{font-size:13px;line-height:1.6;color:var(--muted);border-top:1px solid var(--line);padding-top:20px;max-width:900px}

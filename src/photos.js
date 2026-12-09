@@ -12,4 +12,5 @@ export const PHOTOS = {
   icRow1:        { src: '', alt: '', label: 'photo — programme 1' },
   icRow2:        { src: '', alt: '', label: 'photo — programme 2' },
   icRow3:        { src: '', alt: '', label: 'photo — programme 3' },
+  investHero:    { src: '', alt: '', label: 'photo — camel milk collection / community enterprise' },
 };

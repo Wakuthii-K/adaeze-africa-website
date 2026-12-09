@@ -36,6 +36,7 @@ export default function Header() {
         <nav id="site-nav" className={open ? 'nav open' : 'nav'}>
           <NavLink to="/" end className="hide-s">Our work</NavLink>
           <NavLink to="/indigenous-connection">Indigenous Connection</NavLink>
+          <NavLink to="/invest">Invest in us</NavLink>
           <NavLink to="/contact" className="btn btn-p nav-cta">Contact us</NavLink>
         </nav>
       </div>

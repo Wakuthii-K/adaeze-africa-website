@@ -14,6 +14,7 @@ export default function Footer() {
             <h4>Explore</h4>
             <Link to="/">Home</Link>
             <Link to="/indigenous-connection">Indigenous Connection</Link>
+            <Link to="/invest">Invest in us</Link>
             <Link to="/contact">Contact</Link>
           </div>
           <div>
